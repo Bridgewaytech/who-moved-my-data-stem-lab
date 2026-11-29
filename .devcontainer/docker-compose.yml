@@ -1,0 +1,22 @@
+version: '3.8'
+services:
+  postgres-db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: datasquad
+      POSTGRES_PASSWORD: stempassword
+      POSTGRES_DB: school_data
+    ports:
+      - "5432:5432"
+
+  prometheus:
+    image: prom/prometheus:latest
+    ports:
+      - "9090:9090"
+
+  grafana:
+    image: grafana/grafana:latest
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=datasquad
+    ports:
+      - "3000:3000"
