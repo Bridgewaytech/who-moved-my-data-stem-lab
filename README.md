@@ -6,7 +6,7 @@ Welcome to **The Data Squad STEM Lab**! Whether you're in middle school, high sc
 
 Join **Maya, Leo, and Sam** as you solve broken pipelines, catch silent memory leaks, block fake logins with Zero Trust, and stop AI hallucinations using the exact open-source and enterprise methodologies used by top engineering teams.
 
-📖 **Get the Book, Workshop Guides & Resources:** [GW Data Innovations (GWDI)](https://www.gw-data-innovations-gwdi.com/)  
+📖 **Get the Book[https://www.amazon.com/dp/B0FN5QG518?ref_=cm_sw_r_ffobk_cp_ud_dp_RHW82Y6EWXCCJ3XVT5WH_6&bestFormat=true], Workshop Guides & Resources:** [GW Data Innovations (GWDI)](https://www.gw-data-innovations-gwdi.com/)  
 💻 **Public Repository Link:** `https://github.com/Bridgewaytech/who-moved-my-data-stem-lab`
 
 ---
