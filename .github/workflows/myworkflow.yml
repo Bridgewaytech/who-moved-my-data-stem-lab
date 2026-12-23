@@ -1,10 +1,24 @@
-name: Test Workflow
+name: Docker Maintenance
 
-on: [push]
+on:
+  workflow_dispatch:
 
 jobs:
-  test:
-    runs-on: ubuntu-latest
+  restart-and-check:
+    runs-on: self-hosted # Change to ubuntu-latest if not using a self-hosted runner
     steps:
-      - name: Say hello
-        run: echo "Workflow is working!"
+      - name: Restart Docker
+        run: sudo systemctl restart docker
+
+      - name: Check Docker
+        run: docker info
+
+
+
+
+
+
+
+
+
+ 
